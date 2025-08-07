@@ -1,0 +1,19 @@
+{--air-force-blue: #4F88B0; (79,136,176) --focus
+--alice-blue: #DAE9F2;
+--indigo-dye: #2B4F68;
+--paynes-gray: #5D748C; (93,116,140) --text
+--french-gray: #ABB5C3;
+--ucla-blue: #4475A0;
+--columbia-blue: #B8CFDC; (184,207,220) --secundary
+--alice-blue-2: #E6F0F6;
+--columbia-blue-2: #CAE3EF; (202,227,239) --main}
+
+CAVA
+gradient_color_1 = '#4F9AB7'
+gradient_color_2 = '#6ba7c1'
+gradient_color_3 = '#85b5cc'
+gradient_color_4 = '#9dc2d6'
+gradient_color_5 = '#b4d0e0'
+gradient_color_6 = '#c3d8e7'
+gradient_color_7 = '#d2e0ed'
+gradient_color_8 = '#e0e9f3'
